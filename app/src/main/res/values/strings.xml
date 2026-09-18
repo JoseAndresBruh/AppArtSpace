@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <!-- Textos para la Imagen 1 (Starwalker) -->
+    <string name="artwork_1_title">The Original Starwalker</string>
+    <string name="artwork_1_artist">Toby Fox</string>
+
+    <!-- Textos para la Imagen 2 (Bullet Kin) -->
+    <string name="artwork_2_title">Bullet Kin</string>
+    <string name="artwork_2_artist">Dodge Roll</string>
+
+    <!-- Textos para la Imagen 3 (Cuarteto de Nos) -->
+    <string name="artwork_3_title">Cuarteto de nos</string>
+    <string name="artwork_3_artist">El Cuarteto de Nos</string>
+
+    <!-- Botones -->
+    <string name="btn_previous">Anterior</string>
+    <string name="btn_next">Siguiente</string>
+</resources>
